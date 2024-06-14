@@ -23,11 +23,15 @@ This section will detail all available endpoints, their methods, parameters, and
             </ul>
         </li>
         <li><strong>Get a specific athlete</strong>
+<br>
             <ul>
                 <li><strong>GET</strong> <code>/api/athletes/{id}</code></li>
             </ul>
         </li>
-        <li><strong>Update a specific athlete</strong>
+<br>
+<br>
+ <li><strong>Update a specific athlete</strong>
+<br>
             <ul>
                 <li><strong>PUT</strong> <code>/api/athletes/{id}</code></li>
                 <li><strong>Body:</strong>
