@@ -1,6 +1,16 @@
 This section will detail all available endpoints, their methods, parameters, and examples.
 
 <h1>API Endpoints</h1>
+<h2>Ranking</h2>
+   <br>
+    <ul>
+        <li><strong>Get ranking for a specific movement</strong>
+            <ul>
+                <li><strong>GET</strong> <code>/api/ranking/{movementId}</code></li>
+            </ul>
+        </li>
+    </ul>
+<br>
 <h2>Athletes</h2>
 <ul>
  <li><strong>List all athletes</strong>
@@ -140,14 +150,5 @@ This section will detail all available endpoints, their methods, parameters, and
         </li>
     </ul>
 
-    <h2>Ranking</h2>
-   <br>
-    <ul>
-        <li><strong>Get ranking for a specific movement</strong>
-            <ul>
-                <li><strong>GET</strong> <code>/api/ranking/{movementId}</code></li>
-            </ul>
-        </li>
-    </ul>
-<br>
+  
 
