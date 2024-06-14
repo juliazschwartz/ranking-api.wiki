@@ -4,14 +4,16 @@ This section will detail all available endpoints, their methods, parameters, and
 <h2>Athletes</h2>
 <ul>
  <li><strong>List all athletes</strong>
+<br>
             <ul>
                 <li><strong>GET</strong> <code>/api/athletes</code></li>
             </ul>
-        </li>
-        <li><strong>Create a new athlete</strong>
-            <ul>
-                <li><strong>POST</strong> <code>/api/athletes</code></li>
-                <li><strong>Body:</strong>
+ </li>
+ <li><strong>Create a new athlete</strong>
+<br>
+         <ul>
+          <li><strong>POST</strong> <code>/api/athletes</code></li>
+          <li><strong>Body:</strong>
                     <pre><code>{
     "name": "Athlete Name"
 }</code></pre>
