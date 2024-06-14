@@ -86,7 +86,7 @@ This section will detail all available endpoints, their methods, parameters, and
         </li>
     </ul>
 
-    <h2>Personal Records</h2>
+<h2>Personal Records</h2>
     <ul>
         <li><strong>List all personal records</strong>
             <ul>
