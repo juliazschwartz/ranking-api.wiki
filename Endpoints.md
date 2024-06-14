@@ -47,9 +47,8 @@ This section will detail all available endpoints, their methods, parameters, and
             </ul>
         </li>
     </ul>
-
-    <h2>Movements</h2>
-    <ul>
+<h2>Movements</h2>
+   <ul>
         <li><strong>List all movements</strong>
             <ul>
                 <li><strong>GET</strong> <code>/api/movements</code></li>
