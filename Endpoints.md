@@ -72,6 +72,7 @@ This section will detail all available endpoints, their methods, parameters, and
       <br>
             <ul>
                 <li><strong>POST</strong> <code>/api/movements</code></li>
+<br>
                 <li><strong>Body:</strong>
                     <pre><code>{
     "name": "Movement Name"
