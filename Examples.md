@@ -1,4 +1,4 @@
-# Providing examples using Postman:
+# Examples using Postman:
 
 ## POST new value of athlete in some movement
 <img src="https://github.com/juliazschwartz/ranking-api/blob/main/ex1.jpeg"></img>
