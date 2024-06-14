@@ -47,14 +47,19 @@ This section will detail all available endpoints, their methods, parameters, and
             </ul>
         </li>
     </ul>
+<br>
+<br>
 <h2>Movements</h2>
+<br>
    <ul>
         <li><strong>List all movements</strong>
+      <br>
             <ul>
                 <li><strong>GET</strong> <code>/api/movements</code></li>
             </ul>
         </li>
         <li><strong>Create a new movement</strong>
+      <br>
             <ul>
                 <li><strong>POST</strong> <code>/api/movements</code></li>
                 <li><strong>Body:</strong>
@@ -85,8 +90,10 @@ This section will detail all available endpoints, their methods, parameters, and
             </ul>
         </li>
     </ul>
-
+<br>
+<br>
 <h2>Personal Records</h2>
+  <br>
     <ul>
         <li><strong>List all personal records</strong>
             <ul>
@@ -107,6 +114,7 @@ This section will detail all available endpoints, their methods, parameters, and
             </ul>
         </li>
         <li><strong>Get a specific personal record</strong>
+         <br>
             <ul>
                 <li><strong>GET</strong> <code>/api/personal_records/{id}</code></li>
             </ul>
@@ -122,6 +130,7 @@ This section will detail all available endpoints, their methods, parameters, and
     "date": "2024-06-14"
 }</code></pre>
                 </li>
+             <br>
             </ul>
         </li>
         <li><strong>Delete a specific personal record</strong>
@@ -132,6 +141,7 @@ This section will detail all available endpoints, their methods, parameters, and
     </ul>
 
     <h2>Ranking</h2>
+   <br>
     <ul>
         <li><strong>Get ranking for a specific movement</strong>
             <ul>
@@ -139,4 +149,5 @@ This section will detail all available endpoints, their methods, parameters, and
             </ul>
         </li>
     </ul>
+<br>
 
