@@ -1,6 +1,7 @@
 # Examples using Postman:
 
-## POST new value of athlete in some movement
+## Ex1: POST new value of athlete in some movement
 <img src="https://github.com/juliazschwartz/ranking-api/blob/main/ex1.jpeg"></img>
-## GET Ranking
+<br> 
+## Ex2: GET Ranking
 <img src="https://github.com/juliazschwartz/ranking-api/blob/main/ex2.jpeg"></img>
