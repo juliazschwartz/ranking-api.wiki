@@ -137,6 +137,7 @@ This section will detail all available endpoints, their methods, parameters, and
                 <li><strong>GET</strong> <code>/api/personal_records/{id}</code></li>
             </ul>
         </li>
+<br>
         <li><strong>Update a specific personal record</strong>
             <ul>
                 <li><strong>PUT</strong> <code>/api/personal_records/{id}</code></li>
