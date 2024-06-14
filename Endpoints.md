@@ -1,10 +1,9 @@
 This section will detail all available endpoints, their methods, parameters, and examples.
 
-    <h1>API Endpoints</h1>
-
-    <h2>Athletes</h2>
-    <ul>
-        <li><strong>List all athletes</strong>
+<h1>API Endpoints</h1>
+<h2>Athletes</h2>
+<ul>
+ <li><strong>List all athletes</strong>
             <ul>
                 <li><strong>GET</strong> <code>/api/athletes</code></li>
             </ul>
