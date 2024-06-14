@@ -1,14 +1,5 @@
-This section should detail all available endpoints, their methods, parameters, and examples.
+This section will detail all available endpoints, their methods, parameters, and examples.
 
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>API Endpoints</title>
-</head>
-<body>
     <h1>API Endpoints</h1>
 
     <h2>Athletes</h2>
@@ -142,5 +133,4 @@ This section should detail all available endpoints, their methods, parameters, a
             </ul>
         </li>
     </ul>
-</body>
-</html>
+
