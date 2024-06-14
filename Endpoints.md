@@ -68,6 +68,7 @@ This section will detail all available endpoints, their methods, parameters, and
                 <li><strong>GET</strong> <code>/api/movements</code></li>
             </ul>
         </li>
+<br>
         <li><strong>Create a new movement</strong>
       <br>
             <ul>
@@ -80,11 +81,13 @@ This section will detail all available endpoints, their methods, parameters, and
                 </li>
             </ul>
         </li>
+<br>
         <li><strong>Get a specific movement</strong>
             <ul>
                 <li><strong>GET</strong> <code>/api/movements/{id}</code></li>
             </ul>
         </li>
+<br>
         <li><strong>Update a specific movement</strong>
             <ul>
                 <li><strong>PUT</strong> <code>/api/movements/{id}</code></li>
@@ -95,11 +98,13 @@ This section will detail all available endpoints, their methods, parameters, and
                 </li>
             </ul>
         </li>
+<br>
         <li><strong>Delete a specific movement</strong>
             <ul>
                 <li><strong>DELETE</strong> <code>/api/movements/{id}</code></li>
             </ul>
         </li>
+<br>
     </ul>
 <br>
 <br>
@@ -111,6 +116,7 @@ This section will detail all available endpoints, their methods, parameters, and
                 <li><strong>GET</strong> <code>/api/personal_records</code></li>
             </ul>
         </li>
+<br>
         <li><strong>Create a new personal record</strong>
             <ul>
                 <li><strong>POST</strong> <code>/api/personal_records</code></li>
@@ -124,6 +130,7 @@ This section will detail all available endpoints, their methods, parameters, and
                 </li>
             </ul>
         </li>
+<br>
         <li><strong>Get a specific personal record</strong>
          <br>
             <ul>
@@ -144,11 +151,13 @@ This section will detail all available endpoints, their methods, parameters, and
              <br>
             </ul>
         </li>
+<br>
         <li><strong>Delete a specific personal record</strong>
             <ul>
                 <li><strong>DELETE</strong> <code>/api/personal_records/{id}</code></li>
             </ul>
         </li>
+<br>
     </ul>
 
   
