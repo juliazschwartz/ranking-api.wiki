@@ -3,10 +3,10 @@ The Athlete Performance Tracking API is a RESTful service built with Laravel to 
 
 <h2>Features</h2>
 <ul>
-<li>Athletes Management: Create, read, update, and delete athlete profiles.</li>
-<li>Movements Management: Define and manage different types of movements.</li>
-<li>Personal Records Management: Record and manage athletes' performance data for various movements.</li>
-<li>Ranking System: Retrieve rankings of athletes based on their performance in specific movements.</li>
+<li><strong>Athletes Management:</strong> Create, read, update, and delete athlete profiles.</li>
+<li><strong>Movements Management:</strong> Define and manage different types of movements.</li>
+<li><strong>Personal Records Management:</strong> Record and manage athletes' performance data for various movements.</li>
+<li><strong>Ranking System:</strong> Retrieve rankings of athletes based on their performance in specific movements.</li>
 </ul>
 
 
