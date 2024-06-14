@@ -9,6 +9,8 @@ This section will detail all available endpoints, their methods, parameters, and
                 <li><strong>GET</strong> <code>/api/athletes</code></li>
             </ul>
  </li>
+<br>
+<br>
  <li><strong>Create a new athlete</strong>
 <br>
          <ul>
