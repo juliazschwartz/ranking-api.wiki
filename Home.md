@@ -1,5 +1,6 @@
 <h2> Welcome to the Athlete Ranking Api wiki! </h2>
 The Athlete Performance Tracking API is a RESTful service built with Laravel to manage and track athletes' performance records in various movements. The API allows CRUD operations for athletes, movements, and personal records, providing an efficient way to record and retrieve performance data. Additionally, it includes endpoints to rank athletes based on their performance in specific movements.
+To understand how to run the project, access the [README](https://github.com/juliazschwartz/ranking-api/blob/main/README.md)
 
 <h2>Features</h2>
 <ul>
@@ -8,6 +9,7 @@ The Athlete Performance Tracking API is a RESTful service built with Laravel to 
 <li><strong>Personal Records Management:</strong> Record and manage athletes' performance data for various movements.</li>
 <li><strong>Ranking System:</strong> Retrieve rankings of athletes based on their performance in specific movements.</li>
 </ul>
+
 
 
 <h2>Technologies Used</h2>
