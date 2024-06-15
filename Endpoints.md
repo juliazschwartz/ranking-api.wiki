@@ -1,4 +1,4 @@
-This section will detail all available endpoints, their methods, parameters, and examples.
+This section will detail all available endpoints.
 
 <h1>API Endpoints</h1>
 <h2>Ranking</h2>
