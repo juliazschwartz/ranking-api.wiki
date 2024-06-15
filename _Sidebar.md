@@ -1,3 +1,3 @@
 # Pages
 
-## [Getting Started](https://github.com/juliazschwartz/ranking-api/wiki/Getting-Started)
+## [Getting Started (Steps to run the project)](https://github.com/juliazschwartz/ranking-api/wiki/Getting-Started)
